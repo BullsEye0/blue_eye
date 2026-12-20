@@ -1,5 +1,5 @@
 # Blue Eye
-Blue Eye is a Python Recon Toolkit script. It shows subdomain resolves to IP addresses, company email addresses, technology stacks, and generates beautiful HTML reports — all in one scan!
+Blue Eye is a Python Recon Toolkit script. It shows subdomains resolved to IP addresses, company email addresses, technology stacks, and generates beautiful HTML reports — all in one scan!
 
 To run Blue Eye, all it takes is a domain and company name when prompted.
 
@@ -27,7 +27,7 @@ https://hackingpassion.com/blue-eye-a-python-recon-toolkit/
 
 ****
 
-![Screenshot](img/Blue1.png)
+![Screenshot](images/Blue1.png)
 
 ****
 
@@ -43,9 +43,9 @@ https://hackingpassion.com/blue-eye-a-python-recon-toolkit/
 
 ## 📊 Professional HTML Report
 
-Blue Eye automatically generates beautiful, HTML reports with all your reconnaissance data:
+Blue Eye automatically generates beautiful HTML reports with all your reconnaissance data:
 
-![Blue Eye HTML Report](img/report.png)
+![Blue Eye HTML Report](images/report.png)
 
 The report includes everything discovered during the scan — ready to share or save! 🎯
 
@@ -95,24 +95,35 @@ Have fun ..! 😃
 
 ****
 
-![Screenshot](img/Blue2.png)
+![Screenshot](images/Blue2.png)
 
 ****
 
-# Contact with the coder
+## The book
+
+Blue Eye is by Jolanda de Koff, the author of The Hacking Book: Think Like a Hacker. An Eye-Opening, Hands-On Guide to Ethical Hacking and Penetration Testing.
+
+<a href="https://link.amazon/B0eAVADTC"><img src="images/the-hacking-book.jpg" alt="The Hacking Book by Jolanda de Koff" width="260"></a>
+
+Get the book on Amazon: [link.amazon/B0eAVADTC](https://link.amazon/B0eAVADTC)
+(Paid Link)
+
+***
+
+# Contact the coder
 Social Networks - Connect
 
 * Website [HackingPassion.com](https://hackingpassion.com)
-
-* [Facebook Personal](https://www.facebook.com/profile.php?id=100069546190609)
 
 * [linkedin](https://www.linkedin.com/in/jolandadekoff/)
 
 * [Youtube](https://www.youtube.com/@HackingPassion)
 
-* [Facebook Page](https://www.facebook.com/ethical.hack.group)
+* [Facebook Page](https://www.facebook.com/ethical.hack.group/)
 
 * [Facebook Group](https://www.facebook.com/groups/ethical.hack.group/)
+
+* Email: [info@hackingpassion.com](mailto:info@hackingpassion.com)
 
 
 ***
@@ -142,8 +153,4 @@ HACKING IS NOT A HOBBY, BUT A WAY OF LIFE 🎯
 I have developed Blue Eye because I am passionate about this. 
 Donations are one of the many ways to support what I do.
 
-[Donate](https://hackingpassion.com/donate/)
-
-BAT: Use [Brave](https://brave.com/bul891) and donate on any of my web pages/profiles
-
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=R96YN2PUS8V8W)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/paypalme/hackingpassion)
